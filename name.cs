@@ -25,7 +25,6 @@ namespace IMDBImport
 
 			public Name_Model(string[] namesInfo)
 			{
-				// Vi beholder "nm" i starten, så vi bruger ikke Substring(2) her
 				NConst = namesInfo[0];
 				Primary_Name = namesInfo[1];
 				Birth_Year = ParseNullableInt(namesInfo[2]);
