@@ -20,7 +20,7 @@ namespace IMDBImport
 
         public Title_Model(string[] titlesInfo)
         {
-            TConst = (titlesInfo[0].Substring(2));
+            TConst = titlesInfo[0];
             Title_Type_Id = titlesInfo[1];
             Primary_Title = titlesInfo[2];
             Original_Title = titlesInfo[3];
