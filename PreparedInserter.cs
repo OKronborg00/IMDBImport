@@ -161,7 +161,9 @@ namespace IMDBImport
                 { "sound_department",         31 }, { "soundtrack",           32 },
                 { "special_effects",          33 }, { "stunts",               34 },
                 { "talent_agent",             35 }, { "transportation_department", 36 },
-                { "visual_effects",           37 }, { "writer",               38 }
+                { "visual_effects",           37 }, { "writer",               38 },
+                {"assistant_director",       39 },  {"archive_footage", 40 },
+                { "assistant", 41}
             };
 
             string query = "INSERT INTO name_professions (nconst, profession_id) VALUES (@NConst, @ProfessionId)";
